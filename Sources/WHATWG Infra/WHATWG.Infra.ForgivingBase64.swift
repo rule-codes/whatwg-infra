@@ -16,7 +16,7 @@ extension WHATWG.Infra.ForgivingBase64 {
         return IETF.RFC.`4648`.Base64.decode(
             Swift.String(decoding: units, as: UTF8.self),
             strictness: .init(rejectWhitespace: true, rejectNonzeroTrailingBits: false),
-            padding: .omitted
+            padding: .optional
         )
     }
 }
