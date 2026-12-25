@@ -17,7 +17,7 @@ let package = Package(
     dependencies: [
         .package(url: "https://github.com/rule-codes/byte", branch: "main"),
         .package(url: "https://github.com/rule-codes/ietf-rfc-4648", branch: "main"),
-        .package(url: "https://github.com/rule-codes/whatwg", branch: "main"),
+        .package(url: "https://github.com/rule-codes/whatwg-publications", branch: "main"),
     ],
     targets: [
         .target(
@@ -25,7 +25,7 @@ let package = Package(
             dependencies: [
                 .product(name: "Byte", package: "byte"),
                 .product(name: "IETF RFC 4648", package: "ietf-rfc-4648"),
-                .product(name: "WHATWG", package: "whatwg"),
+                .product(name: "WHATWG", package: "whatwg-publications"),
             ]
         ),
         .testTarget(
