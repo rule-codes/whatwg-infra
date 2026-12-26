@@ -1,3 +1,3 @@
 extension WHATWG {
-    @frozen public enum Infra {}
+    public enum Infra {}
 }

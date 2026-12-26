@@ -1,6 +1,6 @@
 extension WHATWG.Infra {
     // SOURCE: Infra Standard, "ASCII whitespace"
-    @frozen public enum Whitespace {}
+    public enum Whitespace {}
 }
 
 extension WHATWG.Infra.Whitespace {

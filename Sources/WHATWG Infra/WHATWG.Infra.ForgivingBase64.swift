@@ -2,7 +2,7 @@ public import Byte
 import IETF_RFC_4648
 
 extension WHATWG.Infra {
-    @frozen public enum ForgivingBase64 {}
+    public enum ForgivingBase64 {}
 }
 
 extension WHATWG.Infra.ForgivingBase64 {
