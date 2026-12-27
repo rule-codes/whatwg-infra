@@ -10,7 +10,7 @@ extension WHATWG.Infra.ForgivingBase64 {
     public static func decode(_ data: some Swift.Collection<UInt8>) -> [Byte]? {
         var units = data.filter { !WHATWG.Infra.Whitespace.contains($0) }
         if units.count.isMultiple(of: 4) {
-            for _ in 0..<2 where units.last == UInt8(ascii: "=") { units.removeLast() }
+            for _ in 0..<2 where units.last == UInt8(ascii: "=") { _ = units.popLast() }
         }
         guard units.count % 4 != 1, !units.contains(UInt8(ascii: "=")) else { return nil }
         return IETF.RFC.`4648`.Base64.decode(
